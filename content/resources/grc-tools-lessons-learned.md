@@ -1,10 +1,10 @@
 ---
 title: "Lessons Learned: The Hidden Pitfalls of GRC Tools"
-date: 2026-08-20
+date: 2026-11-30
 description: "GRC tools make ISO 27001 and SOC 2 certification easier — but only if you avoid a few costly mistakes. Where templates, tool boundaries, and connectors go wrong, and how to set them up right."
 tags: ["GRC", "ISO 27001", "SOC 2", "Compliance", "ISMS", "Connectors"]
 keywords: ["GRC", "GRC tools", "ISO 27001", "SOC 2", "ISMS", "Compliance", "Connectors", "Certification", "Probo"]
-author: "Jan Lindquist"
+author: "Linaltec"
 summary: "GRC tools and connectors can make certification dramatically easier — but only if you avoid a few costly mistakes we've seen (and made) along the way."
 ---
 
@@ -30,7 +30,7 @@ Not everything that matters to your compliance program will — or should — li
 
 What works well is treating the GRC tool as the index, not the archive. Keep a clear separation between what's managed inside the tool and what lives outside it, but make sure the two are closely and reliably linked — every control or piece of evidence in the tool should point unambiguously to where the real thing lives. When that link is loose or inconsistent, it's usually the first thing that falls apart under audit pressure.
 
-![GRC tool linked to its source evidence systems](grc-tool-vs-evidence-diagram.svg)
+![GRC tool linked to its source evidence systems](/images/grc-tool-vs-evidence-diagram.svg)
 
 One recommendation that keeps this discipline in place: your ISMS Plan should be a single document that reflects the clauses of ISO 27001 directly. That gives you one canonical place that maps your program to the standard — and every policy, procedure, and piece of evidence can link back to it, rather than each living in its own disconnected structure.
 
