@@ -1,14 +1,19 @@
 ---
 title: "Lessons Learned: The Hidden Pitfalls of GRC Tools"
 date: 2026-11-30
-description: "GRC tools make ISO 27001 and SOC 2 certification easier — but only if you avoid a few costly mistakes. Where templates, tool boundaries, and connectors go wrong, and how to set them up right."
-tags: ["GRC", "ISO 27001", "SOC 2", "Compliance", "ISMS", "Connectors"]
-keywords: ["GRC", "GRC tools", "ISO 27001", "SOC 2", "ISMS", "Compliance", "Connectors", "Certification", "Probo"]
+description: "GRC tools make ISO 27001 and ISO 9001 certification easier — but only if you avoid a few costly mistakes. Where templates, tool boundaries, and connectors go wrong, and how to set them up right."
+tags: ["GRC", "ISO 27001", "ISO 9001", "Compliance", "ISMS", "Connectors"]
+keywords: ["GRC", "GRC tools", "ISO 27001", "ISO 9001", "ISMS", "Compliance", "Connectors", "Certification", "Probo"]
 author: "Linaltec"
 summary: "GRC tools and connectors can make certification dramatically easier — but only if you avoid a few costly mistakes we've seen (and made) along the way."
+cover:
+  image: "images/cover-grc-tools.png"
+  alt: "A GRC tool linked by connectors to its real source-of-truth systems — identity provider, cloud and infrastructure, ticketing and change management, and the document repository"
+  caption: "The GRC tool works best as an index into your real systems, not a second archive that drifts from them."
+  relative: false
 ---
 
-If you're heading toward a certification — ISO 27001, SOC 2, or similar — a good GRC (Governance, Risk, and Compliance) tool can be one of the best investments you make. It turns a sprawling, spreadsheet-driven compliance program into something structured, auditable, and honestly a lot less painful to live with day to day. We're strong advocates of using GRC platforms and their connectors, and we recommend them to nearly every client working toward certification.
+If you're heading toward a certification — ISO 27001, ISO 9001, or similar — a good GRC (Governance, Risk, and Compliance) tool can be one of the best investments you make. It turns a sprawling, spreadsheet-driven compliance program into something structured, auditable, and honestly a lot less painful to live with day to day. We're strong advocates of using GRC platforms and their connectors, and we recommend them to nearly every client working toward certification.
 
 But not every GRC tool is created equal, and price differences between them can be significant — sometimes for good reason, sometimes not. More importantly, even a great tool can be set up in a way that quietly works against you. Here are the lessons we've learned, sometimes the hard way, about what to watch out for.
 
